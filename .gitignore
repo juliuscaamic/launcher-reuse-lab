@@ -1,0 +1,8 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.env*
+# project rules are versioned here (overrides a global ignore)
+!CLAUDE.md
