@@ -16,6 +16,8 @@
   "maxFiles": 300,
   "requiredChecks": ["unit", "typecheck", "build", "base-tests", "preview"],
   "tipChecks": ["unit"],
+  "productionUrl": "https://launcher-reuse-lab.vercel.app",
+  "vercelSender": { "login": "vercel[bot]", "id": 35613825 },
   "riskRules": [
     { "glob": ".github/**", "risk": "critical" },
     { "glob": ".claude/**", "risk": "critical" },
