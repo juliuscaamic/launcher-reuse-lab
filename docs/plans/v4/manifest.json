@@ -1,0 +1,5 @@
+{
+  "epics": [
+    { "id": "low", "plan": "docs/plans/v4/low.md", "risk": "low", "scope": ["docs/pilot/**"], "budgetMinutes": 7, "dependsOn": [] }
+  ]
+}
