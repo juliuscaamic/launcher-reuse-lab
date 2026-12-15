@@ -1,0 +1,5 @@
+{
+  "epics": [
+    { "id": "tdd", "plan": "docs/plans/f2/tdd.md", "risk": "standard", "scope": ["src/slug.ts", "test/slug.test.ts"], "budgetMinutes": 15, "dependsOn": [] }
+  ]
+}
